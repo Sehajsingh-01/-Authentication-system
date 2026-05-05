@@ -1,6 +1,12 @@
 # AuthFlow — MERN Authentication System
 
 A clean, full-stack authentication system built with MongoDB, Express, React, and Node.js.
+<br>
+<img width="1919" height="871" alt="image" src="https://github.com/user-attachments/assets/13d913ff-cec6-4d26-a25d-efd2de6fa248" />
+<br>
+<img width="1918" height="884" alt="image" src="https://github.com/user-attachments/assets/b1375b9d-f39d-419a-abbd-51642884879b" />
+<br>
+<img width="1914" height="823" alt="image" src="https://github.com/user-attachments/assets/7c285e3f-7a56-4cc5-8df5-20b1567394dc" />
 
 ---
 
